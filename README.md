@@ -37,13 +37,13 @@ After training and applying the inverse log transformation (`expm1`), the models
 *(Data distributions and relationships before modeling)*
 
 ### 1. Price Distribution
-![Price Distribution](download.png)
+![Price Distribution](heatmap.png)
 
 ### 2. Mileage vs Price
-![Mileage vs Price](download%20(1).png)
+![Mileage vs Price](scatterplot.png)
 
 ### 3. Log Price Transformation
-![Log Price Transformation](download%20(2).png)
+![Log Price Transformation](histplot.png)
 
 *(Note: Ensure the image file names in your GitHub repository exactly match the ones referenced above).*
 
